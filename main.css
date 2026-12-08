@@ -141,3 +141,17 @@ footer {
   color: #7f302b;
   text-align: center;
 }
+
+/* Simplified typographic layout */
+main { max-width: none; }
+section { min-height: 100vh; padding: 10vh 8vw; display: flex; flex-direction: column; justify-content: center; }
+.street { min-height: 100vh; }
+h1 { font-size: clamp(54px, 13vw, 180px); line-height: .86; letter-spacing: -.055em; margin: 0; }
+.loud { margin-top: 8vh; font-size: clamp(16px, 3vw, 34px); letter-spacing: .14em; }
+.turn { min-height: 75vh; }
+h2 { font-size: clamp(64px, 20vw, 240px); letter-spacing: -.065em; }
+.shop { min-height: 100vh; }
+h3 { margin: 0; font-size: clamp(70px, 15vw, 180px); line-height: .9; }
+.bowl { margin: 8vh 0 0; }
+.quiet { margin-top: 8vh; font-size: clamp(22px, 3vw, 36px); }
+footer { padding: 7vh 5vw; font-size: clamp(15px, 2vw, 24px); letter-spacing: .08em; }
